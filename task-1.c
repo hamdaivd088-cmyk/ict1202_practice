@@ -1,11 +1,11 @@
 #include <stdio.h>
 
 int main (void) {
-    printf("NAME:  Munoga Favour\n");
+    printf("NAME:  Nakiranda Shakirah\n");
     
-    printf("PROGRAMME : Computer Science\n");
+    printf("PROGRAMME : Business Computing\n");
     
-    printf("REG NUMBER: VU-BCS-2607-3892-DAY\n");
+    printf("REG NUMBER: VU-BBC-2607-2102-DAY\n");
     
     printf("HEIGHT: 38M\n");
     
